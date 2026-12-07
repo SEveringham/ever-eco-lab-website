@@ -1,7 +1,15 @@
 ---
-title: "Dr Your Name"
-description: "Lab head"
-image: ../../images/placeholder.svg
+title: "Dr Suz Everingham"
+description: "Lecturer, School of Natural Sciences, Macquarie University"
+image: ../../images/Science & Maths Headshots-459.jpg
 ---
 
-Short bio, research interests, and contact details. Add links to Google Scholar, ORCID and your university profile.
+Hi, I’m Suz, I’m a Lecturer in the School of Natural Sciences at Macquarie University in Australia. My research focuses on quantifying plant adaptations and responses to global change. This includes how plant functional traits, phenology and plant-consumer interactions are responding to temperature, precipitation and changes in climate variability and extreme events. I am also working on projects that aim to better integrate fundamental ecological knowledge of plants and their consumers into conservation practice.
+
+I aim to lead a collaborative and supportive lab dedicated to understanding how plants and ecological communities will respond to global change and how we can practically incorporate this data and knowledge into conservation science. We’ll tackle these questions using analytical, experimental, and field-based observational approaches. If you are looking for a Masters or PhD program and this excites you, please reach out.
+
+My previous roles included postodoctoral research at Western Sydney University, Hawkesbury Institute for the Environment and the Australian Research Council Center of Excellence for Plant Success in Nature and Agriculture. As well as postdoctoral research in the Allan Ecology Lab at the Institute of Plant Sciences at the University of Bern, Switzerland. I was awarded my PhD in plant ecology in 2021 at The University of New South Wales and The Australian Botanic Garden, Mt Annan.
+
+I am involved in a global collaborative project BugNet where collected data on this area of research across many countries all over the world (please reach out if you’d like to be involved as a collaborator!).
+
+I love to spend time with my family, out in the bush or nature, walking and taking photos, as well as travelling to see many different parts of the world. I grew up by the beach in Australia and spend a lot of my spare time and thinking time in the ocean.
