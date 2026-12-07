@@ -6,3 +6,5 @@ $font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
 .quarto-grid-item .card-title, .listing-title { font-weight: 600; }
 .hero { padding: 3rem 0 2rem 0; }
 .hero h1 { font-size: 2.6rem; }
+#students a.quarto-grid-link { pointer-events: none; cursor: default; }
+.quarto-grid-item p.card-img-top > img { object-position: top; }
