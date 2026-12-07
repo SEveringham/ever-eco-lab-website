@@ -1,12 +1,31 @@
 ---
 title: "People"
 listing:
-  contents: members
-  type: grid
-  grid-columns: 3
-  image-height: 220px
-  fields: [image, title, description]
+  - id: lab-head
+    contents: members/lab-head.qmd
+    type: grid
+    grid-columns: 3
+    image-height: 300px
+    fields: [image, title, description]
+  - id: students
+    contents: students.yml
+    type: grid
+    grid-columns: 3
+    image-height: 300px
+    fields: [image, title, subtitle, description]
 page-layout: full
 ---
 
-Meet the team. To add someone, copy a file in `people/members/`, edit it, and add a photo to `images/`.
+## Lab head
+
+::: {#lab-head}
+:::
+
+## Students
+
+Short profiles of current lab members. To add yourself, edit `people/students.yml`.
+
+::: {#students}
+:::
+
+Looking for past members? See our [Alumni](alumni.qmd) page.
