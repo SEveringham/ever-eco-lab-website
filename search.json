@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "people/members/example-student.html",
+    "href": "people/members/example-student.html",
+    "title": "Student Name",
+    "section": "",
+    "text": "One or two lines about their project."
+  },
+  {
+    "objectID": "people/index.html",
+    "href": "people/index.html",
+    "title": "People",
+    "section": "",
+    "text": "Meet the team. To add someone, copy a file in people/members/, edit it, and add a photo to images/.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDr Your Name\n\n\nLab head\n\n\n\n\n\n\n\n\n\n\n\n\n\nStudent Name\n\n\nPhD student (example)\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "news/posts/welcome/index.html",
+    "href": "news/posts/welcome/index.html",
+    "title": "Welcome to the lab website",
+    "section": "",
+    "text": "Replace this with your first news item. To add a new post, copy this folder, rename it, and edit the title, date and text."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ever-Eco Lab",
+    "section": "",
+    "text": "We study how plants, insects and pathogens respond to climate change, and what that means for conservation. (Replace with your own one- or two-sentence summary.)"
+  },
+  {
+    "objectID": "index.html#our-research",
+    "href": "index.html#our-research",
+    "title": "Ever-Eco Lab",
+    "section": "Our research",
+    "text": "Our research\nShort paragraph on your main themes, with a link to the Research page."
+  },
+  {
+    "objectID": "index.html#latest-news",
+    "href": "index.html#latest-news",
+    "title": "Ever-Eco Lab",
+    "section": "Latest news",
+    "text": "Latest news\n\n\n\n\n\nWelcome to the lab website\n\n\n\n\n\nOur new lab website is live.\n\n\n\n\n\nDec 8, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "Our work spans three connected themes. Each card below links to a page with more detail.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nClimate change and plant extinction risk\n\n\nPlaceholder: how drought and warming shape species vulnerability.\n\n\n\n\n\n\n\n\n\n\n\n\n\nConservation biology\n\n\nPlaceholder: translating research into conservation action.\n\n\n\n\n\n\n\n\n\n\n\n\n\nPlant–insect–pathogen interactions\n\n\nPlaceholder: how species interactions change in a warming world.\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/projects/species-interactions.html",
+    "href": "research/projects/species-interactions.html",
+    "title": "Plant–insect–pathogen interactions",
+    "section": "",
+    "text": "Write about this research theme here."
+  },
+  {
+    "objectID": "research/projects/conservation-biology.html",
+    "href": "research/projects/conservation-biology.html",
+    "title": "Conservation biology",
+    "section": "",
+    "text": "Write about this research theme here."
+  },
+  {
+    "objectID": "research/projects/climate-extinction-risk.html",
+    "href": "research/projects/climate-extinction-risk.html",
+    "title": "Climate change and plant extinction risk",
+    "section": "",
+    "text": "Write about this research theme here: the question, the approach, key findings, collaborators and funding."
+  },
+  {
+    "objectID": "join.html",
+    "href": "join.html",
+    "title": "Join us",
+    "section": "",
+    "text": "Describe PhD and Honours opportunities and how to get in touch."
+  },
+  {
+    "objectID": "join.html#prospective-students",
+    "href": "join.html#prospective-students",
+    "title": "Join us",
+    "section": "",
+    "text": "Describe PhD and Honours opportunities and how to get in touch."
+  },
+  {
+    "objectID": "join.html#postdocs-and-visitors",
+    "href": "join.html#postdocs-and-visitors",
+    "title": "Join us",
+    "section": "Postdocs and visitors",
+    "text": "Postdocs and visitors\nDescribe fellowship schemes and visitor arrangements."
+  },
+  {
+    "objectID": "join.html#volunteers-and-summer-students",
+    "href": "join.html#volunteers-and-summer-students",
+    "title": "Join us",
+    "section": "Volunteers and summer students",
+    "text": "Volunteers and summer students\nDescribe short-term opportunities."
+  },
+  {
+    "objectID": "join.html#contact",
+    "href": "join.html#contact",
+    "title": "Join us",
+    "section": "Contact",
+    "text": "Contact\nYour name, email, office location and School/Faculty."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Add new papers by pasting their BibTeX entry into publications.bib. Most journals and Google Scholar provide this under “Cite”.\n\n\nSurname, Firstname, and Author Other. 2026. “Example Paper Title (Replace with a Real Entry).” Journal Name. https://doi.org/10.0000/example."
+  },
+  {
+    "objectID": "news/index.html",
+    "href": "news/index.html",
+    "title": "News",
+    "section": "",
+    "text": "Welcome to the lab website\n\n\n\n\n\n\nlab news\n\n\n\nOur new lab website is live.\n\n\n\n\n\nDec 8, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "people/members/lab-head.html",
+    "href": "people/members/lab-head.html",
+    "title": "Dr Your Name",
+    "section": "",
+    "text": "Short bio, research interests, and contact details. Add links to Google Scholar, ORCID and your university profile."
+  }
+]

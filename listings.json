@@ -1,0 +1,29 @@
+[
+  {
+    "listing": "/people/index.html",
+    "items": [
+      "/people/members/lab-head.html",
+      "/people/members/example-student.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/news/posts/welcome/index.html"
+    ]
+  },
+  {
+    "listing": "/research/index.html",
+    "items": [
+      "/research/projects/climate-extinction-risk.html",
+      "/research/projects/conservation-biology.html",
+      "/research/projects/species-interactions.html"
+    ]
+  },
+  {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/posts/welcome/index.html"
+    ]
+  }
+]
