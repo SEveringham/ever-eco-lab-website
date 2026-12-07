@@ -1,1 +1,1 @@
-Sitemap: https://SEveringham.github.io/ever-eco-lab-website/sitemap.xml
+Sitemap: https://ever-eco.com/sitemap.xml
