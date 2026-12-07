@@ -23,7 +23,7 @@ page-layout: full
 
 ## Students
 
-Short profiles of current lab members. To add yourself, edit `people/students.yml`.
+Current Lab Members
 
 ::: {#students}
 :::
