@@ -1,7 +1,0 @@
----
-title: "Student Name"
-description: "PhD student (example)"
-image: ../../images/placeholder.svg
----
-
-One or two lines about their project.
