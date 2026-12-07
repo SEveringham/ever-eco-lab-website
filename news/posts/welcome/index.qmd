@@ -1,0 +1,8 @@
+---
+title: "Welcome to the lab website"
+description: "Our new lab website is live."
+date: 2026-12-08
+categories: [lab news]
+---
+
+Replace this with your first news item. To add a new post, copy this folder, rename it, and edit the title, date and text.

@@ -1,0 +1,24 @@
+---
+title: "Ever-Eco Lab"
+toc: false
+listing:
+  - id: latest-news
+    contents: news/posts
+    type: default
+    max-items: 3
+    sort: "date desc"
+    fields: [date, title, description]
+---
+
+::: {.hero}
+We study how plants, insects and pathogens respond to climate change, and what that means for conservation. *(Replace with your own one- or two-sentence summary.)*
+:::
+
+## Our research
+
+Short paragraph on your main themes, with a link to the [Research](research/index.qmd) page.
+
+## Latest news
+
+::: {#latest-news}
+:::

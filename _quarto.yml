@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Ever-Eco Lab"
+  description: "Climate change ecology and conservation biology at Macquarie University"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - research/index.qmd
+      - people/index.qmd
+      - publications.qmd
+      - news/index.qmd
+      - join.qmd
+    right:
+      - icon: github
+        href: https://github.com/YOUR-LAB-ORG
+  page-footer:
+    left: "© 2026 Ever-Eco Lab, Macquarie University"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false

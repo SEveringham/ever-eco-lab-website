@@ -1,0 +1,8 @@
+/*-- scss:defaults --*/
+$primary: #2e6b4f;
+$font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+.quarto-grid-item .card-title, .listing-title { font-weight: 600; }
+.hero { padding: 3rem 0 2rem 0; }
+.hero h1 { font-size: 2.6rem; }

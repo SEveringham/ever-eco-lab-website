@@ -1,0 +1,7 @@
+---
+title: "Climate change and plant extinction risk"
+description: "Placeholder: how drought and warming shape species vulnerability."
+image: ../../images/placeholder.svg
+---
+
+Write about this research theme here: the question, the approach, key findings, collaborators and funding.

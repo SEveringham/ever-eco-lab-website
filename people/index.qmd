@@ -1,0 +1,12 @@
+---
+title: "People"
+listing:
+  contents: members
+  type: grid
+  grid-columns: 3
+  image-height: 220px
+  fields: [image, title, description]
+page-layout: full
+---
+
+Meet the team. To add someone, copy a file in `people/members/`, edit it, and add a photo to `images/`.

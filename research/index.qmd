@@ -1,0 +1,12 @@
+---
+title: "Research"
+listing:
+  contents: projects
+  type: grid
+  grid-columns: 3
+  image-height: 180px
+  fields: [image, title, description]
+page-layout: full
+---
+
+Our work spans three connected themes. Each card below links to a page with more detail.

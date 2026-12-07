@@ -1,0 +1,7 @@
+---
+title: "Plant–insect–pathogen interactions"
+description: "Placeholder: how species interactions change in a warming world."
+image: ../../images/placeholder.svg
+---
+
+Write about this research theme here.
