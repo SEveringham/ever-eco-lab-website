@@ -1,10 +1,10 @@
 ---
 title: "Dr Suz Everingham"
 description: "Lecturer, School of Natural Sciences, Macquarie University"
-image: ../../images/Science & Maths Headshots-459.jpg
+image: ../../images/suzheadshot.jpg
 ---
 
-![](../../images/Science & Maths Headshots-459.jpg){width=120}
+![](../../images/suzheadshot.jpg){width=120}
 
 
 Hi, I’m Suz, I’m a Lecturer in the School of Natural Sciences at Macquarie University in Australia. My research focuses on quantifying plant adaptations and responses to global change. This includes how plant functional traits, phenology and plant-consumer interactions are responding to temperature, precipitation and changes in climate variability and extreme events. I am also working on projects that aim to better integrate fundamental ecological knowledge of plants and their consumers into conservation practice.
