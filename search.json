@@ -63,11 +63,11 @@
     "text": "Add new papers by pasting their BibTeX entry into publications.bib. Most journals and Google Scholar provide this under “Cite”.\n\n\nSurname, Firstname, and Author Other. 2026. “Example Paper Title (Replace with a Real Entry).” Journal Name, ahead of print. https://doi.org/10.0000/example."
   },
   {
-    "objectID": "people/members/example-student.html",
-    "href": "people/members/example-student.html",
-    "title": "Student Name",
+    "objectID": "people/members/lab-head.html",
+    "href": "people/members/lab-head.html",
+    "title": "Dr Suz Everingham",
     "section": "",
-    "text": "One or two lines about their project."
+    "text": "Hi, I’m Suz, I’m a Lecturer in the School of Natural Sciences at Macquarie University in Australia. My research focuses on quantifying plant adaptations and responses to global change. This includes how plant functional traits, phenology and plant-consumer interactions are responding to temperature, precipitation and changes in climate variability and extreme events. I am also working on projects that aim to better integrate fundamental ecological knowledge of plants and their consumers into conservation practice.\nI aim to lead a collaborative and supportive lab dedicated to understanding how plants and ecological communities will respond to global change and how we can practically incorporate this data and knowledge into conservation science. We’ll tackle these questions using analytical, experimental, and field-based observational approaches. If you are looking for a Masters or PhD program and this excites you, please reach out.\nMy previous roles included postodoctoral research at Western Sydney University, Hawkesbury Institute for the Environment and the Australian Research Council Center of Excellence for Plant Success in Nature and Agriculture. As well as postdoctoral research in the Allan Ecology Lab at the Institute of Plant Sciences at the University of Bern, Switzerland. I was awarded my PhD in plant ecology in 2021 at The University of New South Wales and The Australian Botanic Garden, Mt Annan.\nI am involved in a global collaborative project BugNet where collected data on this area of research across many countries all over the world (please reach out if you’d like to be involved as a collaborator!).\nI love to spend time with my family, out in the bush or nature, walking and taking photos, as well as travelling to see many different parts of the world. I grew up by the beach in Australia and spend a lot of my spare time and thinking time in the ocean."
   },
   {
     "objectID": "people/alumni.html",
@@ -91,18 +91,25 @@
     "text": "Summer students, interns and visitors\n\nName Surname (Summer 2026–27). Project title. Now: Position, Institution."
   },
   {
-    "objectID": "people/members/lab-head.html",
-    "href": "people/members/lab-head.html",
-    "title": "Dr Suz Everingham",
-    "section": "",
-    "text": "Hi, I’m Suz, I’m a Lecturer in the School of Natural Sciences at Macquarie University in Australia. My research focuses on quantifying plant adaptations and responses to global change. This includes how plant functional traits, phenology and plant-consumer interactions are responding to temperature, precipitation and changes in climate variability and extreme events. I am also working on projects that aim to better integrate fundamental ecological knowledge of plants and their consumers into conservation practice.\nI aim to lead a collaborative and supportive lab dedicated to understanding how plants and ecological communities will respond to global change and how we can practically incorporate this data and knowledge into conservation science. We’ll tackle these questions using analytical, experimental, and field-based observational approaches. If you are looking for a Masters or PhD program and this excites you, please reach out.\nMy previous roles included postodoctoral research at Western Sydney University, Hawkesbury Institute for the Environment and the Australian Research Council Center of Excellence for Plant Success in Nature and Agriculture. As well as postdoctoral research in the Allan Ecology Lab at the Institute of Plant Sciences at the University of Bern, Switzerland. I was awarded my PhD in plant ecology in 2021 at The University of New South Wales and The Australian Botanic Garden, Mt Annan.\nI am involved in a global collaborative project BugNet where collected data on this area of research across many countries all over the world (please reach out if you’d like to be involved as a collaborator!).\nI love to spend time with my family, out in the bush or nature, walking and taking photos, as well as travelling to see many different parts of the world. I grew up by the beach in Australia and spend a lot of my spare time and thinking time in the ocean."
-  },
-  {
     "objectID": "people/index.html",
     "href": "people/index.html",
     "title": "People",
     "section": "",
-    "text": "Meet the team. To add someone, copy a file in people/members/, edit it, and add a photo to images/.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDr Suz Everingham\n\n\nLecturer, School of Natural Sciences, Macquarie University\n\n\n\n\n\n\n\n\n\n\n\n\nStudent Name\n\n\nPhD student (example)\n\n\n\n\n\nNo matching items"
+    "text": "Lecturer, School of Natural Sciences, Macquarie University\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "people/index.html#lab-head",
+    "href": "people/index.html#lab-head",
+    "title": "People",
+    "section": "",
+    "text": "Lecturer, School of Natural Sciences, Macquarie University\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "people/index.html#students",
+    "href": "people/index.html#students",
+    "title": "People",
+    "section": "Students",
+    "text": "Students\nShort profiles of current lab members. To add yourself, edit people/students.yml.\n\n\n\n\nNo matching items\n\nLooking for past members? See our Alumni page."
   },
   {
     "objectID": "index.html",
