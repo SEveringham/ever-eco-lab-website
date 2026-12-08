@@ -16,7 +16,7 @@ listing:
 page-layout: full
 ---
 
-## Lab head
+## Primary Investigator
 
 ::: {#lab-head}
 :::

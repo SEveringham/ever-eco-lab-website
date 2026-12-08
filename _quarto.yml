@@ -26,5 +26,4 @@ website:
 
 format:
   html:
-    theme: [cosmo, styles.scss]
-    toc: false
+    theme: [cosmo, sty
