@@ -10,18 +10,19 @@ listing:
     fields: [date, title, description]
 ---
 ![](images/photo_collage_banner.jpg){width=1000}
-
 ::: {.hero}
-We study how plants respond to global change such as changes in climate, land use and decreasing biodiversity. We focus on global change responses in plant traits, phenology and community-level interactions including plant-consumer interactions. We also aim to better integrate this fundamental ecological data in conservation practice including accurrate assessment of species extinction risk.
+We are a diverse team aiming to understan how plants and their interactions with consumers (insects and pathogens) respond to global change, including climate change, land use change and biodiversity losses.
 :::
 
 ## Our research
 
-Short paragraph on your main themes, with a link to the [Research](research/index.qmd) page.
+We focus on global change responses in plant traits, phenology and community-level interactions including plant-consumer interactions. We also aim to better integrate this fundamental ecological data in conservation practice including accurrate assessment of species extinction risk. Our methods include a wide range of techniques such as large field surveys and experiments, glasshouse and growth chamber experiments, laboratory testing of seeds, leaves and other plant material, and big data analyses using historical data from field notes, herbaria and published literature. We are very open to new ideas from prospective students and postdocs. You can read more about our research projects here: [RESEARCH](research/index.qmd)
 
 ## Lab Values
 
 Our lab is committed to growing a welcoming, equitable and supportive research team where people from all backgrounds can undertake exciting science. We believe that diverse perspectives strengthen our research team, and that barriers in research, study and science affect members of our community differently. In our day-to-day work we aim to: communicate openly and with respect, foster a healthy and sustainable work culture, provide equitable access to projects and regularly reflect on our team and personal practices and biases to improve the culture of our team.
+
+We are members of the Society for Open, Reliable and Transparent Ecology and Evolutionary Biology (https://sortee.org/). We strive to ensure our research practices, particularly our manuscripts, data and code are openly available and reproducible for other researchers and the public.
 
 ## Latest news
 
