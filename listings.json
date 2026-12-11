@@ -1,8 +1,8 @@
 [
   {
-    "listing": "/people/index.html",
+    "listing": "/news/index.html",
     "items": [
-      "/people/members/lab-head.html"
+      "/news/posts/welcome/index.html"
     ]
   },
   {
@@ -14,13 +14,13 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/people/index.html",
     "items": [
-      "/news/posts/welcome/index.html"
+      "/people/members/lab-head.html"
     ]
   },
   {
-    "listing": "/news/index.html",
+    "listing": "/index.html",
     "items": [
       "/news/posts/welcome/index.html"
     ]
