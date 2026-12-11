@@ -9,14 +9,19 @@ listing:
     sort: "date desc"
     fields: [date, title, description]
 ---
+![](images/photo_collage_banner.jpg){width=1000}
 
 ::: {.hero}
-We study how plants, insects and pathogens respond to climate change, and what that means for conservation. *(Replace with your own one- or two-sentence summary.)*
+We study how plants respond to global change such as changes in climate, land use and decreasing biodiversity. We focus on global change responses in plant traits, phenology and community-level interactions including plant-consumer interactions. We also aim to better integrate this fundamental ecological data in conservation practice including accurrate assessment of species extinction risk.
 :::
 
 ## Our research
 
 Short paragraph on your main themes, with a link to the [Research](research/index.qmd) page.
+
+## Lab Values
+
+Our lab is committed to growing a welcoming, equitable and supportive research team where people from all backgrounds can undertake exciting science. We believe that diverse perspectives strengthen our research team, and that barriers in research, study and science affect members of our community differently. In our day-to-day work we aim to: communicate openly and with respect, foster a healthy and sustainable work culture, provide equitable access to projects and regularly reflect on our team and personal practices and biases to improve the culture of our team.
 
 ## Latest news
 
