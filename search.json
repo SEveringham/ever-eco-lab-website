@@ -1,17 +1,10 @@
 [
   {
-    "objectID": "research/projects/conservation-biology.html",
-    "href": "research/projects/conservation-biology.html",
-    "title": "Conservation biology",
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "Write about this research theme here."
-  },
-  {
-    "objectID": "research/projects/climate-extinction-risk.html",
-    "href": "research/projects/climate-extinction-risk.html",
-    "title": "Climate change and plant extinction risk",
-    "section": "",
-    "text": "Write about this research theme here: the question, the approach, key findings, collaborators and funding."
+    "text": "Add new papers by pasting their BibTeX entry into publications.bib. Most journals and Google Scholar provide this under “Cite”.\n\n\nSurname, Firstname, and Author Other. 2026. “Example Paper Title (Replace with a Real Entry).” Journal Name, ahead of print. https://doi.org/10.0000/example."
   },
   {
     "objectID": "join.html",
@@ -49,25 +42,53 @@
     "text": "Contact\nYour name, email, office location and School/Faculty."
   },
   {
-    "objectID": "news/posts/welcome/index.html",
-    "href": "news/posts/welcome/index.html",
-    "title": "Welcome to the lab website",
-    "section": "",
-    "text": "Replace this with your first news item. To add a new post, copy this folder, rename it, and edit the title, date and text."
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Add new papers by pasting their BibTeX entry into publications.bib. Most journals and Google Scholar provide this under “Cite”.\n\n\nSurname, Firstname, and Author Other. 2026. “Example Paper Title (Replace with a Real Entry).” Journal Name, ahead of print. https://doi.org/10.0000/example."
-  },
-  {
     "objectID": "people/members/lab-head.html",
     "href": "people/members/lab-head.html",
     "title": "Dr Suz Everingham",
     "section": "",
     "text": "Hi, I’m Suz, I’m a Lecturer in the School of Natural Sciences at Macquarie University in Australia. My research focuses on quantifying plant adaptations and responses to global change. This includes how plant functional traits, phenology and plant-consumer interactions are responding to temperature, precipitation and changes in climate variability and extreme events. I am also working on projects that aim to better integrate fundamental ecological knowledge of plants and their consumers into conservation practice.\nI aim to lead a collaborative and supportive lab dedicated to understanding how plants and ecological communities will respond to global change and how we can practically incorporate this data and knowledge into conservation science. We’ll tackle these questions using analytical, experimental, and field-based observational approaches. If you are looking for a Masters or PhD program and this excites you, please reach out.\nMy previous roles included postodoctoral research at Western Sydney University, Hawkesbury Institute for the Environment and the Australian Research Council Center of Excellence for Plant Success in Nature and Agriculture. As well as postdoctoral research in the Allan Ecology Lab at the Institute of Plant Sciences at the University of Bern, Switzerland. I was awarded my PhD in plant ecology in 2021 at The University of New South Wales and The Australian Botanic Garden, Mt Annan.\nI am involved in a global collaborative project BugNet where collected data on this area of research across many countries all over the world (please reach out if you’d like to be involved as a collaborator!).\nI love to spend time with my family, out in the bush or nature, walking and taking photos, as well as travelling to see many different parts of the world. I grew up by the beach in Australia and spend a lot of my spare time and thinking time in the ocean."
+  },
+  {
+    "objectID": "news/index.html",
+    "href": "news/index.html",
+    "title": "News",
+    "section": "",
+    "text": "Welcome to the lab website\n\n\n\nlab news\n\n\n\n\nOur new lab website is live.\n\n\n\n\n\n\nDec 8, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/projects/conservation-biology.html",
+    "href": "research/projects/conservation-biology.html",
+    "title": "Conservation biology",
+    "section": "",
+    "text": "Write about this research theme here."
+  },
+  {
+    "objectID": "research/projects/species-interactions.html",
+    "href": "research/projects/species-interactions.html",
+    "title": "Plant–insect–pathogen interactions",
+    "section": "",
+    "text": "Write about this research theme here."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "Our work spans three connected themes. Each card below links to a page with more detail.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nClimate change and plant extinction risk\n\n\nPlaceholder: how drought and warming shape species vulnerability.\n\n\n\n\n\n\n\n\n\n\n\n\nConservation biology\n\n\nPlaceholder: translating research into conservation action.\n\n\n\n\n\n\n\n\n\n\n\n\nPlant–insect–pathogen interactions\n\n\nPlaceholder: how species interactions change in a warming world.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/projects/climate-extinction-risk.html",
+    "href": "research/projects/climate-extinction-risk.html",
+    "title": "Climate change and plant extinction risk",
+    "section": "",
+    "text": "Write about this research theme here: the question, the approach, key findings, collaborators and funding."
+  },
+  {
+    "objectID": "news/posts/welcome/index.html",
+    "href": "news/posts/welcome/index.html",
+    "title": "Welcome to the lab website",
+    "section": "",
+    "text": "Replace this with your first news item. To add a new post, copy this folder, rename it, and edit the title, date and text."
   },
   {
     "objectID": "people/alumni.html",
@@ -112,6 +133,13 @@
     "text": "Students\nCurrent Lab Members\n\n\n\n\n\n\n\n\n\n\nKaren Harper\n\n\nMRes, Macquarie University (Primary Supervisor: Dr Caragh Threlfall)\n\n\nTwo or three lines about your project and interests.\n\n\n\n\n\nNo matching items\n\nLooking for past members? See our Alumni page."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ever-Eco Lab",
+    "section": "",
+    "text": "We are a diverse team aiming to understand how plants and their interactions with consumers (insects and pathogens) respond to global change, including climate change, land use change and biodiversity losses."
+  },
+  {
     "objectID": "index.html#our-research",
     "href": "index.html#our-research",
     "title": "Ever-Eco Lab",
@@ -131,26 +159,5 @@
     "title": "Ever-Eco Lab",
     "section": "Latest news",
     "text": "Latest news\n\n\n\n\n\nWelcome to the lab website\n\n\n\nOur new lab website is live.\n\n\n\n\n\n\nDec 8, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "news/index.html",
-    "href": "news/index.html",
-    "title": "News",
-    "section": "",
-    "text": "Welcome to the lab website\n\n\n\nlab news\n\n\n\n\nOur new lab website is live.\n\n\n\n\n\n\nDec 8, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "research/index.html",
-    "href": "research/index.html",
-    "title": "Research",
-    "section": "",
-    "text": "Our work spans three connected themes. Each card below links to a page with more detail.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nClimate change and plant extinction risk\n\n\nPlaceholder: how drought and warming shape species vulnerability.\n\n\n\n\n\n\n\n\n\n\n\n\nConservation biology\n\n\nPlaceholder: translating research into conservation action.\n\n\n\n\n\n\n\n\n\n\n\n\nPlant–insect–pathogen interactions\n\n\nPlaceholder: how species interactions change in a warming world.\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "research/projects/species-interactions.html",
-    "href": "research/projects/species-interactions.html",
-    "title": "Plant–insect–pathogen interactions",
-    "section": "",
-    "text": "Write about this research theme here."
   }
 ]
