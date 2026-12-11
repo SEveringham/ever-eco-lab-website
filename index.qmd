@@ -10,9 +10,11 @@ listing:
     fields: [date, title, description]
 ---
 ![](images/photo_collage_banner.jpg){width=1000}
+
 ::: {.hero}
-We are a diverse team aiming to understan how plants and their interactions with consumers (insects and pathogens) respond to global change, including climate change, land use change and biodiversity losses.
+We are a diverse team aiming to understand how plants and their interactions with consumers (insects and pathogens) respond to global change, including climate change, land use change and biodiversity losses.
 :::
+
 
 ## Our research
 
