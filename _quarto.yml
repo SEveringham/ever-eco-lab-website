@@ -19,7 +19,7 @@ website:
       - join.qmd
     right:
       - icon: github
-        href: https://github.com/YOUR-LAB-ORG
+        href: https://github.com/SEveringham/ever-eco-lab-website
   page-footer:
     left: "© 2026 Ever-Eco Lab, Macquarie University"
     right: "Built with Quarto"
