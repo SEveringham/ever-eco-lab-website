@@ -1,31 +1,50 @@
 ---
-title: "Ever-Eco Lab"
+pagetitle: "Ever-Eco Lab"
+page-layout: custom
 toc: false
-listing:
-  - id: latest-news
-    contents: news/posts
-    type: default
-    max-items: 3
-    sort: "date desc"
-    fields: [date, title, description]
 ---
-![](images/photo_collage_banner.jpg){width=1000}
 
-We are a diverse team aiming to understand how plants and their interactions with consumers (insects and pathogens) respond to global change, including climate change, land use change and biodiversity losses.
+```{=html}
+<section class="hero-band">
+  <div class="wrap">
+    <h1>Ever-Eco Lab</h1>
+    <p class="tagline">Plants, insects and pathogens in a changing world</p>
+    <div class="btn-row">
+      <a class="btn-light-lab" href="research/index.html">Our research</a>
+      <a class="btn-ghost-lab" href="join.html">Join the lab</a>
+    </div>
+  </div>
+</section>
 
+<div class="wrap">
+  <div class="photo-strip">
+    <img src="images/photo1.jpg" alt="Eucalypt woodland track">
+    <img src="images/photo2.jpg" alt="Fieldwork in grassland">
+    <img src="images/photo3.jpg" alt="Grasshopper in grass">
+    <img src="images/photo4.jpg" alt="Leaf beetles under a microscope">
+    <img src="images/photo5.jpg" alt="Pink native wildflowers">
+    <img src="images/photo6.jpg" alt="Eucalypt leaf with damage">
+  </div>
 
+  <p class="intro">We are a diverse team aiming to understand how plants and their interactions with consumers (insects and pathogens) respond to global change, including climate change, land use change and biodiversity losses.</p>
 
-## Our research
+  <h2 class="section-title">Our research</h2>
+  <div class="cards">
+    <div class="card-lab"><h3>Plant traits and phenology</h3><p>How plants adjust their traits and timing as climates change.</p></div>
+    <div class="card-lab"><h3>Plant-consumer interactions</h3><p>How insects and pathogens respond to global change, and what it means for plants.</p></div>
+    <div class="card-lab"><h3>Conservation and extinction risk</h3><p>Putting ecological data to work in assessing species extinction risk.</p></div>
+  </div>
+  <p class="more">We use field surveys and experiments, glasshouse and growth chamber work, laboratory testing of seeds and leaves, and big data analyses of field notes, herbaria and published literature. <a href="research/index.html">Read about our projects</a>.</p>
+</div>
 
-We focus on global change responses in plant traits, phenology and community-level interactions including plant-consumer interactions. We also aim to better integrate this fundamental ecological data in conservation practice including accurrate assessment of species extinction risk. Our methods include a wide range of techniques such as large field surveys and experiments, glasshouse and growth chamber experiments, laboratory testing of seeds, leaves and other plant material, and big data analyses using historical data from field notes, herbaria and published literature. We are very open to new ideas from prospective students and postdocs. You can read more about our research projects here: [RESEARCH](research/index.qmd)
-
-## Lab Values
-
-Our lab is committed to growing a welcoming, equitable and supportive research team where people from all backgrounds can undertake exciting science. We believe that diverse perspectives strengthen our research team, and that barriers in research, study and science affect members of our community differently. In our day-to-day work we aim to: communicate openly and with respect, foster a healthy and sustainable work culture, provide equitable access to projects and regularly reflect on our team and personal practices and biases to improve the culture of our team.
-
-We are members of the Society for Open, Reliable and Transparent Ecology and Evolutionary Biology (https://sortee.org/). We strive to ensure our research practices, particularly our manuscripts, data and code are openly available and reproducible for other researchers and the public.
-
-## Latest news
-
-::: {#latest-news}
-:::
+<section class="band">
+  <div class="wrap">
+    <h2 class="section-title">Lab values</h2>
+    <div class="cards">
+      <div class="card-lab plain"><h3>Welcoming</h3><p>Replace with your own lab values text.</p></div>
+      <div class="card-lab plain"><h3>Equitable</h3><p>Replace with your own lab values text.</p></div>
+      <div class="card-lab plain"><h3>Supportive</h3><p>Replace with your own lab values text.</p></div>
+    </div>
+  </div>
+</section>
+```
