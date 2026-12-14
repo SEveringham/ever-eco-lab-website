@@ -1,0 +1,7 @@
+---
+title: "Lab values"
+---
+
+Our lab is committed to growing a welcoming, equitable and supportive research team where people from all backgrounds can undertake exciting science. We believe that diverse perspectives strengthen our research team, and that barriers in research, study and science affect members of our community differently. In our day-to-day work we aim to: communicate openly and with respect, foster a healthy and sustainable work culture, provide equitable access to projects and regularly reflect on our team and personal practices and biases to improve the culture of our team.
+
+We are members of the Society for Open, Reliable and Transparent Ecology and Evolutionary Biology (https://sortee.org/). We strive to ensure our research practices, particularly our manuscripts, data and code are openly available and reproducible for other researchers and the public.
