@@ -56,3 +56,7 @@ $font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
 .more { max-width: 48rem; margin: 1.5rem auto 2rem; text-align: center; }
 .band { background: color-mix(in srgb, var(--bs-primary) 12%, white); padding: 1rem 0 3.5rem; margin-top: 3rem; }
 .band .card-lab { border-top: 0; }
+
+.btn-row { text-align: center; margin: 1.5rem 0 2.5rem; }
+.btn-solid-lab { background: var(--bs-primary); color: #fff; border: 2px solid var(--bs-primary); }
+.btn-outline-lab { background: transparent; color: var(--bs-primary); border: 2px solid var(--bs-primary); }

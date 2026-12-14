@@ -15,6 +15,11 @@ toc: false
 
 <p class="intro">We are a diverse team aiming to understand how plants and their interactions with consumers (insects and pathogens) respond to global change, including climate change, land use change and biodiversity losses.</p>
 
+<div class="btn-row">
+  <a class="btn-solid-lab" href="research/index.html">Our research</a>
+  <a class="btn-outline-lab" href="join.html">Join the lab</a>
+</div>
+
 <h2 class="section-title">Our research</h2>
 <div class="cards">
   <a class="card-lab" href="research/projects/climate-extinction-risk.html"><h3>Plant traits and phenology</h3><p>How plants adjust their traits and timing as climates change.</p></a>
