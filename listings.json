@@ -1,5 +1,11 @@
 [
   {
+    "listing": "/people/index.html",
+    "items": [
+      "/people/members/lab-head.html"
+    ]
+  },
+  {
     "listing": "/news/index.html",
     "items": [
       "/news/posts/welcome/index.html"
@@ -11,18 +17,6 @@
       "/research/projects/climate-extinction-risk.html",
       "/research/projects/conservation-biology.html",
       "/research/projects/species-interactions.html"
-    ]
-  },
-  {
-    "listing": "/people/index.html",
-    "items": [
-      "/people/members/lab-head.html"
-    ]
-  },
-  {
-    "listing": "/index.html",
-    "items": [
-      "/news/posts/welcome/index.html"
     ]
   }
 ]
