@@ -19,11 +19,11 @@ toc: false
 <div class="wrap">
   <div class="photo-strip">
     <img src="images/Bushwalk.JPG" alt="Eucalypt woodland track">
-    <img src="images/fieldwork.HEIC" alt="Fieldwork in grassland">
+    <img src="images/fieldwork.jpg" alt="Fieldwork in grassland">
     <img src="images/cicada.JPG" alt="Grasshopper in grass">
     <img src="images/Beetles.JPG" alt="Leaf beetles under a microscope">
     <img src="images/boronia.HEIC" alt="Pink native wildflowers">
-    <img src="images/disease_leaf.HEIC" alt="Eucalypt leaf with damage">
+    <img src="images/disease_leaf.jpg" alt="Eucalypt leaf with damage">
   </div>
 
   <p class="intro">We are a diverse team aiming to understand how plants and their interactions with consumers (insects and pathogens) respond to global change, including climate change, land use change and biodiversity losses.</p>
