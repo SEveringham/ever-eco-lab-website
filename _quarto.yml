@@ -10,7 +10,6 @@ website:
   navbar:
     background: primary
     left:
-     left:
       - href: index.qmd
         text: Home
       - text: Research
