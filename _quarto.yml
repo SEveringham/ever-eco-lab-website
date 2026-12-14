@@ -10,13 +10,33 @@ website:
   navbar:
     background: primary
     left:
+     left:
       - href: index.qmd
         text: Home
-      - research/index.qmd
-      - people/index.qmd
+      - text: Research
+        menu:
+          - text: All research
+            href: research/index.qmd
+          - text: Plant traits and phenology
+            href: research/projects/climate-extinction-risk.qmd
+          - text: Plant-consumer interactions
+            href: research/projects/species-interactions.qmd
+          - text: Conservation and extinction risk
+            href: research/projects/conservation-biology.qmd
+      - text: People
+        menu:
+          - text: Current members
+            href: people/index.qmd
+          - text: Alumni
+            href: people/alumni.qmd
       - publications.qmd
       - news/index.qmd
-      - join.qmd
+      - text: About
+        menu:
+          - text: Lab values
+            href: lab-values.qmd
+          - text: Join us
+            href: join.qmd
     right:
       - icon: github
         href: https://github.com/SEveringham/ever-eco-lab-website
