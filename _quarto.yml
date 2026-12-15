@@ -14,21 +14,18 @@ website:
         text: Home
       - text: Research
         menu:
-          - text: All research
+          - text: Our Research
             href: research/index.qmd
-          - text: Plant traits and phenology
-            href: research/projects/climate-extinction-risk.qmd
-          - text: Plant-consumer interactions
-            href: research/projects/species-interactions.qmd
-          - text: Conservation and extinction risk
-            href: research/projects/conservation-biology.qmd
+          - text: Publications
+            href: publications.qmd
+          - text: Open, Transparent and Reliable Practices 
+            href: research/researchpractices.qmd
       - text: People
         menu:
           - text: Current members
             href: people/index.qmd
           - text: Alumni
             href: people/alumni.qmd
-      - publications.qmd
       - news/index.qmd
       - text: About
         menu:
