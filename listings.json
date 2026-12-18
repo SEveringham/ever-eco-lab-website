@@ -6,17 +6,17 @@
     ]
   },
   {
+    "listing": "/people/index.html",
+    "items": [
+      "/people/members/lab-head.html"
+    ]
+  },
+  {
     "listing": "/research/index.html",
     "items": [
       "/research/projects/climate-extinction-risk.html",
       "/research/projects/conservation-biology.html",
       "/research/projects/species-interactions.html"
-    ]
-  },
-  {
-    "listing": "/people/index.html",
-    "items": [
-      "/people/members/lab-head.html"
     ]
   }
 ]
