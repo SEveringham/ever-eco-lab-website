@@ -20,12 +20,4 @@ toc: false
   <a class="btn-outline-lab" href="join.html">Join the lab</a>
 </div>
 
-<h2 class="section-title">Our research</h2>
-<div class="cards">
-  <a class="card-lab" href="research/projects/climate-extinction-risk.html"><h3>Plant traits and phenology</h3><p>How plants adjust their traits and timing as climates change.</p></a>
-  <a class="card-lab" href="research/projects/species-interactions.html"><h3>Plant-consumer interactions</h3><p>How insects and pathogens respond to global change.</p></a>
-  <a class="card-lab" href="research/projects/conservation-biology.html"><h3>Conservation and extinction risk</h3><p>Putting ecological data to work in assessing extinction risk.</p></a>
-</div>
-
-<p class="more">Interested in joining us? See <a href="join.html">Join us</a>, or read about our <a href="lab-values.html">lab values</a>.</p>
 ```
