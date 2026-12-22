@@ -5,7 +5,5 @@ nocite: |
   @*
 ---
 
-Add new papers by pasting their BibTeX entry into `publications.bib`. Most journals and Google Scholar provide this under "Cite".
-
 ::: {#refs}
 :::
