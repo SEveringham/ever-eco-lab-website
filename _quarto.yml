@@ -6,8 +6,10 @@ project:
 
 website:
   title: "Ever-Eco Lab"
+  favicon: images/small_icon.png
   description: "Climate change ecology and conservation biology at Macquarie University"
   navbar:
+    logo: images/white_on_green_logo.png
     background: primary
     left:
       - href: index.qmd
