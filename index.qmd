@@ -18,7 +18,12 @@ toc: false
 </style>
 ```
 
+
 ```{=html}
+<div class="top-banner">
+  <img src="images/banner.jpg" alt="Describe the banner photo here">
+</div>
+
 <div class="photo-strip">
   <img src="images/Bushwalk.JPG" alt="Eucalypt woodland track">
   <img src="images/fieldwork.jpg" alt="Fieldwork in grassland">
