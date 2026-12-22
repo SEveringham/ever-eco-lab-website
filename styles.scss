@@ -90,3 +90,6 @@ $font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
 .btn-row { text-align: center; margin: 1.5rem 0 2.5rem; }
 .btn-solid-lab { background: var(--bs-primary); color: #fff; border: 2px solid var(--bs-primary); }
 .btn-outline-lab { background: transparent; color: var(--bs-primary); border: 2px solid var(--bs-primary); }
+
+.top-banner { margin-bottom: 1.25rem; }
+.top-banner img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.15); }
