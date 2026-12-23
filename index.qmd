@@ -21,7 +21,7 @@ toc: false
 
 ```{=html}
 <div class="top-banner">
-  <img src="images/narrow_banner.jpg" alt="logo banner for Ever-Eco Lab">
+  <img src="images/narrow_banner.png" alt="logo banner for Ever-Eco Lab">
 </div>
 
 <div class="photo-strip">
