@@ -1,5 +1,5 @@
 ---
-title: "Ever-Eco Lab"
+pagetitle: "Ever-Eco Lab"
 toc: false
 ---
 
