@@ -93,3 +93,5 @@ $font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
 
 .top-banner { margin-bottom: 1.25rem; }
 .top-banner img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+
+.top-banner img { border-radius: 0; box-shadow: none; mix-blend-mode: multiply; }
